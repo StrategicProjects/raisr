@@ -2,6 +2,8 @@
 
 ## raisr 0.1.0
 
+CRAN release: 2026-09-29
+
 Initial release.
 
 - [`rais_available()`](https://strategicprojects.github.io/raisr/reference/rais_available.md)
